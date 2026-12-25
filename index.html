@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080810">
+  <meta name="description" content="Персональный сайт и портфолио">
+  <title>Cyber Card</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#hero" aria-label="Cyber Card home"><span>CYBER</span>_CARD</a>
+
+      <button class="menu-toggle" id="menuToggle" type="button"
+        aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation">☰</button>
+
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#hero" data-i18n="home">Главная</a>
+        <a href="#about" data-i18n="about">Обо мне</a>
+        <a href="#skills" data-i18n="skills">Навыки</a>
+        <a href="#projects" data-i18n="projects">Проекты</a>
+        <a href="#contacts" data-i18n="contacts">Контакты</a>
+      </nav>
+
+      <div class="settings">
+        <label class="sr-only" for="languageSelect">Language</label>
+        <select id="languageSelect">
+          <option value="ru">🇷🇺 Русский</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="de">🇩🇪 Deutsch</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="pl">🇵🇱 Polski</option>
+          <option value="uk">🇺🇦 Українська</option>
+        </select>
+
+        <button id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему">☀</button>
+
+        <label class="sr-only" for="schemeSelect">Color scheme</label>
+        <select id="schemeSelect">
+          <option value="purple">Purple</option>
+          <option value="cyan">Cyan</option>
+          <option value="green">Green</option>
+          <option value="red">Red</option>
+          <option value="orange">Orange</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero"></section>
+    <section id="about"></section>
+    <section id="skills"></section>
+    <section id="projects"></section>
+    <section id="contacts"></section>
+  </main>
+
+  <footer id="footer"></footer>
+  <button id="scrollTop" type="button" aria-label="Наверх">↑</button>
+</body>
+</html>
